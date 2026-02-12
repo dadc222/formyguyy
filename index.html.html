@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+    <title>Эрхэм хүндэт Баттулга таньд ❤️</title>
+    <!-- Montserrat фонт - орчин үеийн, цэвэрхэн -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        /* МОБАЙЛ ОПТИМИЗАЦИЯ – БҮХ ДЭЛГЭЦЭНД ТОХИРНО */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            background: linear-gradient(145deg, #ffdde1 0%, #f9c9d1 100%);
+            font-family: 'Montserrat', sans-serif;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow-x: hidden;
+            padding: 12px;
+            width: 100%;
+        }
+
+        /* хөвж буй зүрхэн бөмбөлөгүүд */
+        .heart-balloon {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.65;
+            user-select: none;
+            pointer-events: none;
+            z-index: 5;
+            animation: float-around 18s infinite alternate ease-in-out;
+            filter: drop-shadow(0 6px 10px rgba(231, 76, 110, 0.2));
+        }
+
+        @media (max-width: 600px) {
+            .heart-balloon {
+                font-size: 1.7rem;
+                opacity: 0.55;
+            }
+            .heart-balloon:nth-child(n+8) {
+                display: none;
+            }
+        }
+
+        .heart-balloon:nth-child(1) { top: 8%; left: 3%; font-size: 2.4rem; animation-duration: 19s; }
+        .heart-balloon:nth-child(2) { top: 75%; left: 88%; font-size: 2rem; animation-duration: 17s; }
+        .heart-balloon:nth-child(3) { top: 35%; left: 10%; font-size: 2.6rem; animation-duration: 23s; }
+        .heart-balloon:nth-child(4) { top: 82%; left: 15%; font-size: 1.9rem; animation-duration: 20s; }
+        .heart-balloon:nth-child(5) { top: 12%; left: 80%; font-size: 2.5rem; animation-duration: 24s; }
+        .heart-balloon:nth-child(6) { top: 50%; left: 55%; font-size: 2.2rem; animation-duration: 21s; }
+        .heart-balloon:nth-child(7) { top: 25%; left: 92%; font-size: 1.8rem; animation-duration: 22s; }
+        .heart-balloon:nth-child(8) { top: 88%; left: 70%; font-size: 2rem; animation-duration: 23s; }
+        .heart-balloon:nth-child(9) { top: 45%; left: 5%; font-size: 2.1rem; animation-duration: 18s; }
+        .heart-balloon:nth-child(10) { top: 18%; left: 40%; font-size: 2.3rem; animation-duration: 25s; }
+        .heart-balloon:nth-child(11) { top: 68%; left: 48%; font-size: 1.9rem; animation-duration: 20s; }
+        .heart-balloon:nth-child(12) { top: 5%; left: 28%; font-size: 2.5rem; animation-duration: 19s; }
+
+        @keyframes float-around {
+            0% { transform: translate(0, 0) rotate(0deg); }
+            25% { transform: translate(20px, -30px) rotate(6deg); }
+            50% { transform: translate(-15px, 25px) rotate(-4deg); }
+            75% { transform: translate(25px, 15px) rotate(8deg); }
+            100% { transform: translate(-20px, -20px) rotate(-3deg); }
+        }
+
+        .valentine-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-radius: 40px;
+            border: 1.5px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 20px 35px -8px rgba(220, 20, 60, 0.25);
+            padding: 30px 22px;
+            max-width: 550px;
+            width: 100%;
+            text-align: center;
+            z-index: 20;
+            position: relative;
+            transition: 0.2s;
+            margin: 5px auto;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #b33b4c;
+            text-shadow: 2px 2px 0 #ffe9ef;
+            margin-bottom: 18px;
+            letter-spacing: -0.3px;
+            line-height: 1.3;
+            word-break: break-word;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .question {
+            font-size: 1.9rem;
+            font-weight: 700;
+            color: #7a2e3a;
+            background: rgba(255, 235, 238, 0.7);
+            display: inline-block;
+            padding: 10px 24px;
+            border-radius: 50px;
+            backdrop-filter: blur(4px);
+            margin-bottom: 30px;
+            border: 2px dashed #ff8da1;
+            box-shadow: 0 4px 10px #ffb6c1;
+            line-height: 1.3;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 15px 0 10px;
+            position: relative;
+        }
+
+        .btn {
+            font-size: 1.9rem;
+            font-weight: 700;
+            padding: 14px 35px;
+            border: none;
+            border-radius: 60px;
+            background: white;
+            box-shadow: 0 10px 0 #b3b3b3, 0 8px 20px rgba(0,0,0,0.15);
+            transition: all 0.08s ease;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            letter-spacing: 1.5px;
+            border: 2px solid white;
+            position: relative;
+            z-index: 30;
+            min-width: 140px;
+            -webkit-appearance: none;
+        }
+
+        .btn-yes {
+            background: #ff5e7c;
+            color: white;
+            box-shadow: 0 10px 0 #a12f44, 0 8px 20px #ff9eb5;
+        }
+
+        .btn-no {
+            background: #6b5b5e;
+            color: #ffe6e9;
+            box-shadow: 0 10px 0 #3e3033;
+            border-color: #ffe0e3;
+        }
+
+        .btn-no:hover {
+            transform: translateX(300px) translateY(-180px) scale(0.8);
+            transition: transform 0.4s cubic-bezier(0.34, 1.3, 0.7, 1);
+        }
+
+        .btn-no:active {
+            transform: translateX(220px) translateY(-200px) scale(0.7) !important;
+            transition: transform 0.3s !important;
+        }
+
+        .btn-yes:active {
+            transform: translateY(6px);
+            box-shadow: 0 4px 0 #a12f44, 0 10px 20px #ff7a9e;
+        }
+
+        .hidden-message {
+            display: none;
+            margin-top: 30px;
+            padding: 22px 16px;
+            background: rgba(255, 245, 247, 0.95);
+            backdrop-filter: blur(12px);
+            border-radius: 50px 50px 50px 20px;
+            border: 3px solid #ffb3c6;
+            color: #a53f4d;
+            font-size: 1.7rem;
+            font-weight: 600;
+            animation: pop 0.45s;
+            box-shadow: 0 15px 25px rgba(255, 80, 120, 0.25);
+            word-break: break-word;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        @keyframes pop {
+            0% { transform: scale(0.3); opacity: 0; }
+            80% { transform: scale(1.05); }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .location-name {
+            font-size: 1.9rem;
+            font-weight: 900;
+            color: #c1284a;
+            background: #fff0f3;
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            margin: 12px 0 6px;
+            border: 3px dotted #ff6f91;
+            line-height: 1.3;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 0 rgba(255, 200, 200, 0.5);
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .time {
+            font-size: 2rem;
+            font-weight: 900;
+            background: #ffe2e8;
+            padding: 10px 20px;
+            border-radius: 40px;
+            display: inline-block;
+            color: #811f2f;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 0 rgba(255, 200, 200, 0.5);
+            border: 3px solid #ffa5b9;
+            box-shadow: 0 5px 0 #b84c5c;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .heart-beat {
+            font-size: 2.5rem;
+            display: inline-block;
+            animation: heartbeat 1.2s infinite;
+            margin: 0 5px;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            30% { transform: scale(1.3); }
+            50% { transform: scale(1.1); }
+            70% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
+        .footer-credit {
+            margin-top: 25px;
+            color: #ac4f5e;
+            font-size: 1.2rem;
+            font-weight: 600;
+            opacity: 0.95;
+            letter-spacing: 0.5px;
+            background: rgba(255, 220, 230, 0.6);
+            padding: 14px 18px;
+            border-radius: 50px;
+            backdrop-filter: blur(4px);
+            border: 2px solid #ffb6c1;
+            line-height: 1.4;
+            word-break: break-word;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        @media (max-width: 480px) {
+            body { padding: 8px; }
+            .valentine-card { padding: 22px 16px; border-radius: 36px; }
+            h1 { font-size: 1.7rem; margin-bottom: 12px; }
+            .question { font-size: 1.6rem; padding: 8px 18px; margin-bottom: 22px; }
+            
+            .button-container { gap: 15px; }
+            .btn {
+                font-size: 1.7rem;
+                padding: 12px 24px;
+                min-width: 120px;
+                box-shadow: 0 8px 0 #a12f44, 0 6px 15px rgba(0,0,0,0.1);
+            }
+            .btn-no { box-shadow: 0 8px 0 #3e3033; }
+            
+            .btn-no:active {
+                transform: translateX(140px) translateY(-150px) scale(0.65) !important;
+            }
+            .btn-no:hover {
+                transform: translateX(160px) translateY(-140px) scale(0.7);
+            }
+            
+            .hidden-message {
+                font-size: 1.5rem;
+                padding: 18px 12px;
+            }
+            .location-name { 
+                font-size: 1.7rem; 
+                font-weight: 900;
+            }
+            .time { 
+                font-size: 1.8rem; 
+                font-weight: 900;
+            }
+            .footer-credit { font-size: 1rem; padding: 12px 14px; }
+            .heart-beat { font-size: 2.2rem; }
+        }
+
+        @media (max-width: 380px) {
+            h1 { font-size: 1.5rem; }
+            .question { font-size: 1.4rem; }
+            .btn {
+                font-size: 1.5rem;
+                padding: 10px 18px;
+                min-width: 100px;
+            }
+            .btn-no:active {
+                transform: translateX(100px) translateY(-130px) scale(0.6) !important;
+            }
+            .location-name { font-size: 1.5rem; }
+            .time { font-size: 1.6rem; }
+            .footer-credit { font-size: 0.95rem; }
+        }
+
+        @media (max-height: 500px) and (orientation: landscape) {
+            .valentine-card { padding: 15px 20px; }
+            h1 { font-size: 1.6rem; margin-bottom: 8px; }
+            .question { margin-bottom: 15px; }
+            .btn { padding: 8px 25px; font-size: 1.6rem; }
+            .btn-no:active {
+                transform: translateX(250px) translateY(-70px) scale(0.7) !important;
+            }
+            .hidden-message { margin-top: 15px; }
+        }
+
+        .btn-no {
+            transition: transform 0.25s cubic-bezier(0.2, 1.2, 0.8, 1.2);
+        }
+
+        .btn:focus-visible {
+            outline: none;
+        }
+
+        @media (max-width: 600px) {
+            .heart-balloon:nth-child(n+8) {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon">❤️🎈</div>
+    <div class="heart-balloon" style="font-size:3rem; opacity:0.5;">💖</div>
+    <div class="heart-balloon" style="font-size:2.5rem; opacity:0.6;">🧡</div>
+
+    <div class="valentine-card">
+        <h1>💘 Эрхэм хүндэт Баттулга таньд 💘</h1>
+        <div class="question">
+            Миний Валентин болооч?
+        </div>
+        
+        <div class="button-container">
+            <button class="btn btn-yes" id="yesBtn">ТИЙМ</button>
+            <button class="btn btn-no" id="noBtn">ҮГҮЙ</button>
+        </div>
+
+        <div id="loveMessage" class="hidden-message">
+            <span style="font-size:2.8rem;">🥰💖🏠</span><br>
+            <span style="font-size:1.9rem; font-weight:800; line-height:1.3; display:inline-block; margin-top:5px; font-family:'Montserrat', sans-serif;">Вуахха, мэдээж ТИЙМ шүүдээ хонгор минь!</span><br>
+            <div style="margin: 18px 0 8px;">
+                <span class="location-name">🏡 Цогзолмаагийн гэр 🏡</span><br>
+                <span class="time">⏰ Өнөөдөр орой 18:00 цагт ⏰</span>
+            </div>
+            <div style="font-size:1.7rem; margin-top:20px; font-weight:700; font-family:'Montserrat', sans-serif;">
+                вуадага вуадага 😘 тэсэн ядан хүлээж байя!<br>
+                <span class="heart-beat">❤️</span> <span class="heart-beat">❤️</span> <span class="heart-beat">❤️</span>
+            </div>
+            <div style="margin-top:20px; font-size:2.2rem;">✨💕✨</div>
+        </div>
+
+        <div class="footer-credit">
+            ❤️ Эквивалент солилцоо хийцгээе! Би чамд амьдралынхаа тэн хагасыг өгнө, чи надад тэн хагасаа өг ❤️
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            "use strict";
+
+            const yesButton = document.getElementById('yesBtn');
+            const noButton = document.getElementById('noBtn');
+            const messageDiv = document.getElementById('loveMessage');
+
+            function moveNoButtonAway() {
+                if (!noButton) return;
+                const isMobile = window.innerWidth <= 600;
+                const x = isMobile ? (Math.random() * 300) - 150 : (Math.random() * 500) - 250;
+                const y = isMobile ? (Math.random() * -200) - 30 : (Math.random() * -400) - 50;
+                const rotate = Math.random() * 30 - 15;
+                noButton.style.transform = `translateX(${x}px) translateY(${y}px) rotate(${rotate}deg) scale(0.8)`;
+                noButton.style.transition = 'transform 0.35s cubic-bezier(0.2, 1.2, 0.8, 1.2)';
+                noButton.style.opacity = '0.9';
+            }
+
+            if (noButton) {
+                noButton.addEventListener('mouseenter', moveNoButtonAway);
+                noButton.addEventListener('touchstart', function(e) {
+                    e.preventDefault();
+                    moveNoButtonAway();
+                }, { passive: false });
+                
+                noButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    moveNoButtonAway();
+                });
+
+                noButton.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        moveNoButtonAway();
+                    }
+                });
+            }
+
+            if (yesButton) {
+                yesButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    messageDiv.style.display = 'block';
+                    messageDiv.classList.add('pop');
+                    yesButton.style.transform = 'scale(1.1)';
+                    setTimeout(() => { yesButton.style.transform = 'scale(1)'; }, 200);
+                    
+                    setTimeout(() => {
+                        messageDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 100);
+                });
+
+                yesButton.addEventListener('mouseenter', function() {
+                    yesButton.style.backgroundColor = '#ff3b5c';
+                });
+                yesButton.addEventListener('mouseleave', function() {
+                    yesButton.style.backgroundColor = '#ff5e7c';
+                });
+            }
+
+            window.addEventListener('load', function() {
+                if (noButton) {
+                    noButton.style.transform = 'translateX(10px) translateY(-5px) rotate(-1deg)';
+                }
+                if (messageDiv) messageDiv.style.display = 'none';
+            });
+
+            if (messageDiv) messageDiv.style.display = 'none';
+
+            window.addEventListener('orientationchange', function() {
+                if (noButton) {
+                    noButton.style.transform = 'translateX(10px) translateY(-5px) rotate(-1deg)';
+                }
+            });
+        })();
+    </script>
+</body>
+</html>
